@@ -1,0 +1,4 @@
+# Full-resolution local film masters. The web editions live in films/.
+/Pelagia*.mp4
+.DS_Store
+Thumbs.db

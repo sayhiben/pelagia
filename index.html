@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pelagia · Four studies in an imaginary sea</title>
+<meta name="theme-color" content="#031321">
+<meta name="description" content="An atlas of six imaginary plankton and three encounters in a drop of seawater. Explore four interactive works, watch the films, and collect the prints.">
+<meta property="og:title" content="Pelagia">
+<meta property="og:description" content="Four studies in an imaginary sea.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://sayhiben.github.io/pelagia/Pelagia.jpg">
+<link rel="icon" href="assets/emblem.svg" type="image/svg+xml">
+<link rel="preload" href="assets/type/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/collection.css">
+<script defer src="assets/collection.js"></script>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <symbol id="out" viewBox="0 0 20 20"><path d="M3 17 17 3M4 3h13v13"/></symbol>
+  <symbol id="x" viewBox="0 0 20 20"><path d="m3 3 14 14M17 3 3 17"/></symbol>
+  <symbol id="play" viewBox="0 0 20 20"><path d="M5 2.5 17 10 5 17.5Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="frame" viewBox="0 0 20 20"><rect x="2" y="3" width="16" height="14" rx="1"/><circle cx="7" cy="8" r="1.5"/><path d="m2 15 4-4 3 3 5-6 4 5"/></symbol>
+</svg>
+<div class="gallery">
+ <header>
+  <a class="wordmark" href="#atlas"><img src="assets/emblem.svg" width="39" height="39" alt="">Pelagia</a>
+  <nav aria-label="Information">
+   <button id="aboutButton" aria-haspopup="dialog">About</button>
+   <a href="https://github.com/sayhiben/pelagia">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
+  </nav>
+ </header>
+ <main>
+  <figure>
+   <img id="art" src="assets/study-1.webp" fetchpriority="high" width="1500" height="1500" alt="A luminous, five-armed Hollow Aster, with a star of dark water at its center.">
+  </figure>
+  <section aria-labelledby="title">
+   <div class="copy" aria-live="polite" aria-atomic="true">
+    <p class="label">Study <span id="number">01</span><i></i>04</p>
+    <h1 id="title">An atlas of<br><em>imaginary plankton</em></h1>
+    <p id="description">Six creatures drift through a drop of seawater. Stay with one, or let the current bring you the next.</p>
+   </div>
+   <div class="actions">
+    <a id="enter" href="Pelagia.html"><span>Enter the atlas</span><svg aria-hidden="true"><use href="#out"/></svg></a>
+    <a id="film" href="films/Pelagia.mp4" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#play"/></svg>Watch film <span id="length">0:50</span></a>
+   </div>
+   <div class="paper">
+    <a id="print" href="Pelagia.jpg"><svg aria-hidden="true"><use href="#frame"/></svg>View print</a>
+    <a id="other" href="Pelagia-IV-Three-Seas.jpg" hidden>Three Seas <svg aria-hidden="true"><use href="#out"/></svg></a>
+   </div>
+  </section>
+ </main>
+ <nav class="index" aria-label="Choose a study">
+  <a href="#atlas" aria-current="page"><img src="assets/mini-1.webp" alt=""><span><small>I</small>The Atlas</span></a>
+  <a href="#wake"><img src="assets/mini-2.webp" alt=""><span><small>II</small>What the Water Keeps</span></a>
+  <a href="#reply"><img src="assets/mini-3.webp" alt=""><span><small>III</small>The First Reply</span></a>
+  <a href="#arrival"><img src="assets/mini-4.webp" alt=""><span><small>IV</small>The Late Arrival</span></a>
+ </nav>
+ <noscript><a href="Pelagia-II.html">Study II</a> · <a href="Pelagia-III.html">Study III</a> · <a href="Pelagia-IV.html">Study IV</a></noscript>
+</div>
+<dialog id="about" aria-labelledby="aboutTitle">
+ <form method="dialog"><button aria-label="Close"><svg aria-hidden="true"><use href="#x"/></svg></button></form>
+ <p class="label">Pelagia<i></i>I – IV</p>
+ <h2 id="aboutTitle">A sea small enough<br>to fit on a slide.</h2>
+ <p>It began with six imaginary plankton. I drew their glass shells, gave them names, and started to wonder what would happen if two of them shared the same water.</p>
+ <p>In the second study, a wheel sends a current through a choir of bells. In the third, the bells push back. In the fourth, a bend in a thread connects two wheels that never meet.</p>
+ <p>The mechanics are invented. Each study runs in your browser and starts quietly. Turn on sound inside it, or watch a short film with the sound already mixed.</p>
+ <a href="https://github.com/sayhiben/pelagia">Source on GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
+</dialog>
+<dialog id="theater" aria-labelledby="filmTitle">
+ <div><h2 id="filmTitle">Pelagia</h2>
+ <form method="dialog"><button aria-label="Close film"><svg aria-hidden="true"><use href="#x"/></svg></button></form></div>
+ <video controls playsinline preload="none" aria-label="Selected short film"></video>
+</dialog>
+</body>
+</html>
